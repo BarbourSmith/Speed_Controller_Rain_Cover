@@ -2025,7 +2025,7 @@
             },
             {
               "name": "radius",
-              "ioValue": 4
+              "ioValue": 3.8
             }
           ],
           "topLevel": false,
@@ -2054,7 +2054,7 @@
                 },
                 {
                   "name": "radius",
-                  "ioValue": 4
+                  "ioValue": 3.8
                 }
               ],
               "interpreterVersion": 1,
@@ -2433,10 +2433,6 @@
             {
               "name": "Shape 1",
               "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "simplify",
-              "ioValue": false
             }
           ],
           "unionType": "Fusion"
