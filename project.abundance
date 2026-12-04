@@ -80,84 +80,15 @@
           "ioValues": [
             {
               "name": "Shape 1",
-              "ioValue": {
-                "geometry": "extrude-rectangle-200.66-162.56-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-2",
-                "dimension": "3D",
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "tags": [],
-                "bom": []
-              }
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 2",
-              "ioValue": {
-                "geometry": "extrude-rectangle-158.75-162.56-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-106.67999999999999",
-                "dimension": "3D",
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "tags": [],
-                "bom": []
-              }
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 3",
-              "ioValue": {
-                "geometry": "extrude-rectangle-181.22899999999998-162.56-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-10",
-                "dimension": "3D",
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "tags": [],
-                "bom": []
-              }
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ],
           "unionType": "Fusion"
@@ -222,27 +153,30 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2151",
               "name": "Width (X)",
-              "type": "number"
+              "type": "number",
+              "options": []
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2152",
               "name": "Length (Y)",
-              "type": "number"
+              "type": "number",
+              "options": []
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0254,
+              "y": 0.3385,
               "uniqueID": "id-2153",
               "name": "Geometry",
-              "type": "number"
+              "type": "number",
+              "options": []
             },
             {
               "atomType": "Equation",
@@ -403,20 +337,28 @@
               "uniqueID": "id-2162",
               "ioValues": [
                 {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
                   "name": "Shape 1",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 3",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 4",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape5",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             }
@@ -425,12 +367,12 @@
             {
               "ap2Name": "W",
               "ap1ID": "id-2151",
-              "ap2ID": "id-2155"
+              "ap2ID": "id-2154"
             },
             {
               "ap2Name": "W",
               "ap1ID": "id-2151",
-              "ap2ID": "id-2154"
+              "ap2ID": "id-2155"
             },
             {
               "ap2Name": "L",
@@ -475,12 +417,12 @@
             {
               "ap2Name": "xDist",
               "ap1ID": "id-2155",
-              "ap2ID": "id-2161"
+              "ap2ID": "id-2160"
             },
             {
               "ap2Name": "xDist",
               "ap1ID": "id-2155",
-              "ap2ID": "id-2160"
+              "ap2ID": "id-2161"
             },
             {
               "ap2Name": "yDist",
@@ -668,6 +610,11 @@
           "ap2ID": "id-2149"
         },
         {
+          "ap2Name": "remove",
+          "ap1ID": "id-2149",
+          "ap2ID": "id-2163"
+        },
+        {
           "ap2Name": "number or geometry",
           "ap1ID": "id-2163",
           "ap2ID": "id-2143"
@@ -691,11 +638,6 @@
           "ap2Name": "Shape 3",
           "ap1ID": "id-2167",
           "ap2ID": "id-2146"
-        },
-        {
-          "ap2Name": "remove",
-          "ap1ID": "id-2149",
-          "ap2ID": "id-2163"
         }
       ],
       "parentRepo": {
@@ -775,12 +717,20 @@
       "uniqueID": "id-2322",
       "ioValues": [
         {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
           "name": "Shape 1",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
           "name": "Shape 2",
-          "ioValue": null
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
     },
@@ -838,8 +788,8 @@
         },
         {
           "atomType": "Extrude",
-          "x": 0.2,
-          "y": 0.8,
+          "x": 0.086,
+          "y": 0.7989,
           "uniqueID": "id-2570",
           "ioValues": [
             {
@@ -952,57 +902,11 @@
           "ioValues": [
             {
               "name": "Shape 1",
-              "ioValue": {
-                "geometry": "extrude-rectangle-170-170-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-100",
-                "dimension": "3D",
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "tags": [],
-                "bom": []
-              }
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 2",
-              "ioValue": {
-                "geometry": "extrude-circle-250-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--100",
-                "dimension": "3D",
-                "tags": [],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "bom": []
-              }
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ],
           "unionType": "Fusion"
@@ -1043,24 +947,27 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2579",
-              "name": "X_Length"
+              "name": "X_Length",
+              "options": []
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2580",
-              "name": "Y_Length"
+              "name": "Y_Length",
+              "options": []
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.3,
+              "x": 0.0254,
+              "y": 0.3385,
               "uniqueID": "id-2581",
-              "name": "Radius"
+              "name": "Radius",
+              "options": []
             },
             {
               "atomType": "Code",
@@ -1281,6 +1188,10 @@
                   "uniqueID": "id-2593",
                   "ioValues": [
                     {
+                      "name": "smooth",
+                      "ioValue": false
+                    },
+                    {
                       "name": "Shape 1",
                       "ioValue": "__GEOMETRY_INPUT__"
                     },
@@ -1293,58 +1204,16 @@
                       "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
+                      "name": "smooth",
+                      "ioValue": false
+                    },
+                    {
                       "name": "Shape 1",
-                      "ioValue": {
-                        "geometry": "move-circle-1.65-0-0-0",
-                        "dimension": "2D",
-                        "tags": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            -4
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "bom": []
-                      }
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "Shape 2",
-                      "ioValue": {
-                        "geometry": "circle-4.25",
-                        "dimension": "2D",
-                        "tags": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "bom": []
-                      }
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "Shape 3",
@@ -1377,16 +1246,22 @@
                   "name": "Fusion",
                   "ioValues": [
                     {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
                       "name": "Shape 1",
-                      "ioValue": null
+                      "ioValue": "__GEOMETRY_INPUT__"
                     },
                     {
                       "name": "Shape 2",
-                      "ioValue": null
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
                     }
-                  ],
-                  "unionType": "Assembly",
-                  "unionIndex": 1
+                  ]
                 },
                 {
                   "atomType": "Add-BOM-Tag",
@@ -1463,10 +1338,11 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0,
-                  "y": 0.2,
+                  "x": 0.0254,
+                  "y": 0.1538,
                   "uniqueID": "id-2600",
-                  "name": "Length"
+                  "name": "Length",
+                  "options": []
                 },
                 {
                   "atomType": "Equation",
@@ -1622,16 +1498,24 @@
               "uniqueID": "id-2604",
               "ioValues": [
                 {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
                   "name": "Shape 1",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 3",
-                  "ioValue": null
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
             },
@@ -1675,57 +1559,11 @@
               "ioValues": [
                 {
                   "name": "Shape 1",
-                  "ioValue": {
-                    "geometry": "move-extrude-rectangle-16-12-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-0--6-0",
-                    "dimension": "3D",
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "tags": [],
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "Shape 2",
-                  "ioValue": {
-                    "geometry": "extrude-circle-8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13",
-                    "dimension": "3D",
-                    "tags": [],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "bom": []
-                  }
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ],
               "unionType": "Fusion"
@@ -1837,6 +1675,11 @@
               "ap2ID": "id-2604"
             },
             {
+              "ap2Name": "geometry",
+              "ap1ID": "id-2588",
+              "ap2ID": "id-2603"
+            },
+            {
               "ap2Name": "Shape 2",
               "ap1ID": "id-2603",
               "ap2ID": "id-2604"
@@ -1868,11 +1711,6 @@
             },
             {
               "ap2Name": "geometry",
-              "ap1ID": "id-2588",
-              "ap2ID": "id-2603"
-            },
-            {
-              "ap2Name": "geometry",
               "ap1ID": "id-2756",
               "ap2ID": "id-2759"
             },
@@ -1896,8 +1734,8 @@
         },
         {
           "atomType": "Tag",
-          "x": 0.2,
-          "y": 0.8,
+          "x": 0.2447,
+          "y": 0.8839,
           "uniqueID": "id-2742",
           "name": "Plastic",
           "ioValues": [
@@ -1941,20 +1779,28 @@
           "uniqueID": "id-2751",
           "ioValues": [
             {
+              "name": "makeDisjoint",
+              "ioValue": true
+            },
+            {
               "name": "Shape 2",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 3",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 4",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
             },
             {
               "name": "Shape 5",
-              "ioValue": null
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape6",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -2076,11 +1922,12 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2815",
               "name": "shape",
               "type": "edgeselect",
+              "options": [],
               "selectedEdgeData": {
                 "0": [
                   57,
@@ -2094,10 +1941,11 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2816",
-              "name": "radius"
+              "name": "radius",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2155,321 +2003,11 @@
           "ioValues": [
             {
               "name": "Shape 1",
-              "ioValue": {
-                "geometry": [
-                  {
-                    "geometry": "cut-#2f496e57cca2058c6776b3a4d02bd99e",
-                    "color": "#aad7f2",
-                    "tags": [
-                      "rounded-rectangle",
-                      "2d",
-                      "Plastic"
-                    ],
-                    "bom": [
-                      "Rounded rectangle 180×30 mm, r=4 mm"
-                    ],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "metadata": {},
-                    "selection": {
-                      "edges": [
-                        15
-                      ]
-                    },
-                    "dimension": "3D",
-                    "boundingBox": {
-                      "min": [
-                        -90.00000015,
-                        59.93045442837425,
-                        -1.3680807233026928
-                      ],
-                      "max": [
-                        90.00000015,
-                        103.05090486300907,
-                        42.98808228273414
-                      ]
-                    }
-                  },
-                  {
-                    "geometry": [
-                      {
-                        "geometry": "move-cut-cut-fuse-extrude-circle-8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-move-extrude-rectangle-16-12-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-0--6-0-move-extrude-move-circle-1.65-0-0-0-{\"origin\":[0,0,-4],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--27.75-0-0-13.2-move-loft-move-circle-1.65-0-0-0-circle-4.25-{\"origin\":[0,0,-4],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-0-13.2-0-99-0",
-                        "tags": [
-                          "Plastic"
-                        ],
-                        "bom": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "dimension": "3D",
-                        "boundingBox": {
-                          "min": [
-                            -8.000000100000001,
-                            86.9999999,
-                            -1.00000000489859e-7
-                          ],
-                          "max": [
-                            8.000000100000001,
-                            107.0000001,
-                            13.000000100000001
-                          ]
-                        }
-                      }
-                    ],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "tags": [],
-                    "bom": [],
-                    "nonReplicadSerialized": {},
-                    "boundingBox": {
-                      "min": [
-                        -8.000000100000001,
-                        86.9999999,
-                        -18.550000100000002
-                      ],
-                      "max": [
-                        8.000000100000001,
-                        107.0000001,
-                        32.0000001
-                      ]
-                    }
-                  },
-                  {
-                    "geometry": [
-                      {
-                        "geometry": "move-cut-cut-fuse-extrude-circle-8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-move-extrude-rectangle-16-12-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-0--6-0-move-extrude-move-circle-1.65-0-0-0-{\"origin\":[0,0,-4],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--27.75-0-0-13.2-move-loft-move-circle-1.65-0-0-0-circle-4.25-{\"origin\":[0,0,-4],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-0-13.2-73-99-0",
-                        "tags": [
-                          "Plastic"
-                        ],
-                        "bom": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "dimension": "3D",
-                        "boundingBox": {
-                          "min": [
-                            64.9999999,
-                            86.9999999,
-                            -1.00000000489859e-7
-                          ],
-                          "max": [
-                            81.0000001,
-                            107.0000001,
-                            13.000000100000001
-                          ]
-                        }
-                      }
-                    ],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "tags": [],
-                    "bom": [],
-                    "nonReplicadSerialized": {},
-                    "boundingBox": {
-                      "min": [
-                        64.9999999,
-                        86.9999999,
-                        -18.550000100000002
-                      ],
-                      "max": [
-                        81.0000001,
-                        107.0000001,
-                        32.0000001
-                      ]
-                    }
-                  },
-                  {
-                    "geometry": [
-                      {
-                        "geometry": "move-cut-cut-fuse-extrude-circle-8-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-move-extrude-rectangle-16-12-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-13-0--6-0-move-extrude-move-circle-1.65-0-0-0-{\"origin\":[0,0,-4],\"xDir\":[1,0,0],\"normal\":[0,0,1]}--27.75-0-0-13.2-move-loft-move-circle-1.65-0-0-0-circle-4.25-{\"origin\":[0,0,-4],\"xDir\":[1,0,0],\"normal\":[0,0,1]}-{\"origin\":[0,0,0],\"xDir\":[1,0,0],\"normal\":[0,0,1]}---0-0-13.2--73-99-0",
-                        "tags": [
-                          "Plastic"
-                        ],
-                        "bom": [],
-                        "plane": {
-                          "origin": [
-                            0,
-                            0,
-                            0
-                          ],
-                          "xDir": [
-                            1,
-                            0,
-                            0
-                          ],
-                          "normal": [
-                            0,
-                            0,
-                            1
-                          ]
-                        },
-                        "color": "#aad7f2",
-                        "dimension": "3D",
-                        "boundingBox": {
-                          "min": [
-                            -81.0000001,
-                            86.9999999,
-                            -1.00000000489859e-7
-                          ],
-                          "max": [
-                            -64.9999999,
-                            107.0000001,
-                            13.000000100000001
-                          ]
-                        }
-                      }
-                    ],
-                    "plane": {
-                      "origin": [
-                        0,
-                        0,
-                        0
-                      ],
-                      "xDir": [
-                        1,
-                        0,
-                        0
-                      ],
-                      "normal": [
-                        0,
-                        0,
-                        1
-                      ]
-                    },
-                    "color": "#aad7f2",
-                    "tags": [],
-                    "bom": [],
-                    "nonReplicadSerialized": {},
-                    "boundingBox": {
-                      "min": [
-                        -81.0000001,
-                        86.9999999,
-                        -18.550000100000002
-                      ],
-                      "max": [
-                        -64.9999999,
-                        107.0000001,
-                        32.0000001
-                      ]
-                    }
-                  }
-                ],
-                "plane": {
-                  "origin": [
-                    0,
-                    0,
-                    0
-                  ],
-                  "xDir": [
-                    1,
-                    0,
-                    0
-                  ],
-                  "normal": [
-                    0,
-                    0,
-                    1
-                  ]
-                },
-                "color": "#aad7f2",
-                "tags": [],
-                "bom": [],
-                "dimension": "3D",
-                "nonReplicadSerialized": [
-                  {},
-                  {},
-                  {}
-                ],
-                "boundingBox": {
-                  "min": [
-                    -90.00000015,
-                    59.93045442837425,
-                    -18.550000100000002
-                  ],
-                  "max": [
-                    90.00000015,
-                    107.0000001,
-                    42.98808228273414
-                  ]
-                }
-              }
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "simplify",
+              "ioValue": false
             }
           ],
           "unionType": "Fusion"
@@ -2525,25 +2063,27 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2835",
               "name": "shape",
               "type": "edgeselect",
+              "options": [],
               "selectedEdgeData": {
                 "0": [
-                  71,
-                  86,
-                  56
+                  130,
+                  112,
+                  123
                 ]
               }
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2836",
-              "name": "radius"
+              "name": "radius",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2644,25 +2184,27 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2851",
               "name": "shape",
               "type": "edgeselect",
+              "options": [],
               "selectedEdgeData": {
                 "0": [
-                  18,
                   21,
-                  5
+                  5,
+                  18
                 ]
               }
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2852",
-              "name": "radius"
+              "name": "radius",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2714,8 +2256,8 @@
         },
         {
           "atomType": "GitHubMolecule",
-          "x": 0.2,
-          "y": 0.7,
+          "x": 0.164,
+          "y": 0.8045,
           "uniqueID": "id-2864",
           "name": "selected.Fillet",
           "ioValues": [
@@ -2763,11 +2305,12 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.1538,
               "uniqueID": "id-2867",
               "name": "shape",
               "type": "edgeselect",
+              "options": [],
               "selectedEdgeData": {
                 "0": [
                   15
@@ -2776,10 +2319,11 @@
             },
             {
               "atomType": "Input",
-              "x": 0,
-              "y": 0.2,
+              "x": 0.0254,
+              "y": 0.2462,
               "uniqueID": "id-2868",
-              "name": "radius"
+              "name": "radius",
+              "options": []
             }
           ],
           "allConnectors": [
@@ -2849,6 +2393,10 @@
               "ioValue": 96
             },
             {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
               "name": "Part Name",
               "ioValue": "Speed Controller Rain Shield",
               "currentEquation": "Speed Controller Rain Shield"
@@ -2858,6 +2406,40 @@
           "resolution": 96,
           "importIndex": 0,
           "partName": "Speed Controller Rain Shield"
+        },
+        {
+          "atomType": "Fusion",
+          "x": 0.85,
+          "y": 0.7,
+          "uniqueID": "id-3199",
+          "ioValues": [
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "simplify",
+              "ioValue": false
+            }
+          ],
+          "unionType": "Fusion"
+        },
+        {
+          "atomType": "Fusion",
+          "x": 0.9,
+          "y": 0.65,
+          "uniqueID": "id-3204",
+          "ioValues": [
+            {
+              "name": "Shape 1",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "simplify",
+              "ioValue": false
+            }
+          ],
+          "unionType": "Fusion"
         }
       ],
       "allConnectors": [
@@ -2957,9 +2539,9 @@
           "ap2ID": "id-2828"
         },
         {
-          "ap2Name": "shape",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-2812",
-          "ap2ID": "id-2832"
+          "ap2ID": "id-3199"
         },
         {
           "ap2Name": "shape",
@@ -2967,9 +2549,9 @@
           "ap2ID": "id-2812"
         },
         {
-          "ap2Name": "shape",
+          "ap2Name": "Shape 1",
           "ap1ID": "id-2832",
-          "ap2ID": "id-2848"
+          "ap2ID": "id-3204"
         },
         {
           "ap2Name": "number or geometry",
@@ -2985,12 +2567,27 @@
           "ap2Name": "geometry",
           "ap1ID": "id-2864",
           "ap2ID": "id-2742"
+        },
+        {
+          "ap2Name": "shape",
+          "ap1ID": "id-3199",
+          "ap2ID": "id-2832"
+        },
+        {
+          "ap2Name": "shape",
+          "ap1ID": "id-3204",
+          "ap2ID": "id-2848"
         }
       ],
       "fileTypeVersion": 1
     }
   ],
   "allConnectors": [
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2168",
+      "ap2ID": "id-2313"
+    },
     {
       "ap2Name": "Shape 2",
       "ap1ID": "id-2313",
@@ -3005,11 +2602,6 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-2322",
       "ap2ID": "id-2136"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-2168",
-      "ap2ID": "id-2313"
     },
     {
       "ap2Name": "geometry",
